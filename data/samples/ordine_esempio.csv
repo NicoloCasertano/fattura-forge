@@ -1,0 +1,4 @@
+numero_ordine,cliente_nome,cliente_piva,cliente_indirizzo,cliente_email,descrizione,quantita,prezzo_unitario,aliquota_iva
+ORD-2026-0042,Gamma Logistica S.r.l.,IT11223344556,Via Po 9 - 40100 Bologna (BO),ordini@gamma.example,Trasporto merci nazionale,12,150,22
+ORD-2026-0042,Gamma Logistica S.r.l.,IT11223344556,Via Po 9 - 40100 Bologna (BO),ordini@gamma.example,Stoccaggio magazzino mensile,3,400,22
+ORD-2026-0042,Gamma Logistica S.r.l.,IT11223344556,Via Po 9 - 40100 Bologna (BO),ordini@gamma.example,Gestione documentale,1,250,22

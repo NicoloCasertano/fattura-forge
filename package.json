@@ -1,0 +1,26 @@
+{
+  "name": "fattura-forge",
+  "version": "1.0.0",
+  "description": "Pipeline per generare fatture pro forma (docx, pdf, xlsx) dinamicamente da ordini di pagamento, con storage su PostgreSQL e agenti md di supervisione.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "db:init": "node src/db/init.js",
+    "ingest": "node src/parse/ingest.js",
+    "generate": "node src/generate/index.js",
+    "pipeline": "node src/pipeline.js",
+    "demo": "node src/pipeline.js --demo"
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.6",
+    "docx": "^9.0.2",
+    "exceljs": "^4.4.0",
+    "mammoth": "^1.8.0",
+    "pdf-lib": "^1.17.1",
+    "pdf-parse": "^1.1.1",
+    "pg": "^8.13.1"
+  },
+  "license": "MIT"
+}

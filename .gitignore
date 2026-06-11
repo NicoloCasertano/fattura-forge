@@ -1,0 +1,8 @@
+node_modules/
+output/*.docx
+output/*.pdf
+output/*.xlsx
+.env
+*.log
+.DS_Store
+!.gitkeep
